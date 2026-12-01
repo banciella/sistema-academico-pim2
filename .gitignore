@@ -1,0 +1,21 @@
+# Dados locais gerados ao usar o sistema
+dados/*.json
+dados/*.tmp
+backup_*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Executável gerado pelo PyInstaller
+build/
+dist/
+*.spec
+
+# Sistema / editores
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
