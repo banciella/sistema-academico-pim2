@@ -1,0 +1,103 @@
+{
+  "usuarios": {
+    "admin@unip.br": {
+      "nome": "Administrador do Sistema",
+      "senha": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "perfil": "administrador",
+      "data_cadastro": "01/12/2026 15:32",
+      "ultimo_login": "01/12/2026 15:33",
+      "ultimo_login_anterior": null
+    },
+    "professor@unip.br": {
+      "nome": "Prof. Ageu Alves",
+      "senha": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "perfil": "professor",
+      "data_cadastro": "01/12/2026 15:32",
+      "ultimo_login": null
+    },
+    "aluno@unip.br": {
+      "nome": "Ana Souza",
+      "senha": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "perfil": "aluno",
+      "data_cadastro": "01/12/2026 15:32",
+      "ultimo_login": null
+    },
+    "bruno@unip.br": {
+      "nome": "Bruno Lima",
+      "senha": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "perfil": "aluno",
+      "data_cadastro": "01/12/2026 15:32",
+      "ultimo_login": null
+    }
+  },
+  "mensagens": [
+    {
+      "autor": "professor@unip.br",
+      "nome": "Prof. Ageu Alves",
+      "texto": "Bem-vindos ao fórum! Usem este espaço para tirar dúvidas da disciplina.",
+      "data": "01/12/2026 15:32"
+    },
+    {
+      "autor": "admin@unip.br",
+      "nome": "Administrador do Sistema",
+      "texto": "olá, tudo bem?",
+      "data": "01/12/2026 15:34"
+    }
+  ],
+  "notas": [
+    {
+      "aluno": "aluno@unip.br",
+      "disciplina": "Programação Orientada a Objetos",
+      "nota": 8.5,
+      "data": "01/12/2026 15:32",
+      "professor": "Prof. Ageu Alves"
+    },
+    {
+      "aluno": "aluno@unip.br",
+      "disciplina": "Banco de Dados",
+      "nota": 7.0,
+      "data": "01/12/2026 15:32",
+      "professor": "Prof. Ageu Alves"
+    },
+    {
+      "aluno": "aluno@unip.br",
+      "disciplina": "Engenharia de Software",
+      "nota": 9.0,
+      "data": "01/12/2026 15:32",
+      "professor": "Prof. Ageu Alves"
+    },
+    {
+      "aluno": "bruno@unip.br",
+      "disciplina": "Banco de Dados",
+      "nota": 6.5,
+      "data": "01/12/2026 15:32",
+      "professor": "Prof. Ageu Alves"
+    }
+  ],
+  "eventos": [
+    {
+      "data": "2026-08-04",
+      "descricao": "Início do semestre"
+    },
+    {
+      "data": "2026-09-22",
+      "descricao": "Prova bimestral"
+    },
+    {
+      "data": "2026-11-10",
+      "descricao": "Entrega do PIM"
+    },
+    {
+      "data": "2026-12-05",
+      "descricao": "Prova final"
+    },
+    {
+      "data": "2026-12-19",
+      "descricao": "Término do semestre"
+    }
+  ],
+  "arquivos": [],
+  "config": {
+    "tema": "Claro"
+  }
+}
