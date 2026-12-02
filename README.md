@@ -20,16 +20,15 @@ Aplicação de desktop em Python com interface gráfica em Tkinter. Ela centrali
 
 ## Como executar
 
-Requisito: Python 3.10 ou superior (o Tkinter já vem com o Python no Windows).
+Requisito: Python 3.10 ou superior (o Tkinter já vem junto no Windows).
 
-```bash
-git clone https://github.com/SEU_USUARIO/sistema-academico-pim2.git
-cd sistema-academico-pim2
+1. Clique em **Code > Download ZIP** nesta página e extraia o arquivo.
+2. Abra a pasta extraída no terminal (ou no VS Code).
+3. Execute:
+
 python main.py
-```
 
 Não precisa instalar bibliotecas: o projeto usa só a biblioteca padrão do Python.
-
 ## Contas de teste
 
 Criadas automaticamente na primeira execução. A senha de todas é `123456`.
